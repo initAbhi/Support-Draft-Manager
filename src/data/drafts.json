@@ -1,0 +1,144 @@
+{
+  "categories": [
+    {
+      "id": "compliance",
+      "name": "Compliance",
+      "description": "Legal and regulatory compliance responses",
+      "icon": "Shield"
+    },
+    {
+      "id": "login",
+      "name": "Login & Authentication",
+      "description": "Login issues and authentication support",
+      "icon": "Lock"
+    },
+    {
+      "id": "payments",
+      "name": "Payments & Billing",
+      "description": "Payment processing and billing inquiries",
+      "icon": "CreditCard"
+    },
+    {
+      "id": "technical",
+      "name": "Technical Support",
+      "description": "Technical issues and troubleshooting",
+      "icon": "Wrench"
+    },
+    {
+      "id": "account",
+      "name": "Account Management",
+      "description": "Account settings and profile updates",
+      "icon": "User"
+    },
+    {
+      "id": "general",
+      "name": "General Inquiries",
+      "description": "Common questions and general support",
+      "icon": "HelpCircle"
+    }
+  ],
+  "drafts": {
+    "compliance": [
+      {
+        "id": "gdpr-request",
+        "name": "GDPR Data Request",
+        "content": "Thank you for contacting us regarding your data request. In accordance with GDPR regulations, we're committed to protecting your privacy rights.\n\nWe've received your request to [access/delete/modify] your personal data. Our team will process this within 30 days as required by law.\n\nYou'll receive a confirmation email shortly with the next steps. If you have any questions, please don't hesitate to reach out.\n\nBest regards,\n[Your Name]\nCompliance Team"
+      },
+      {
+        "id": "data-breach",
+        "name": "Data Breach Notification",
+        "content": "We're writing to inform you about a recent security incident that may have affected your account.\n\nWhat happened: [Brief description of incident]\nData affected: [Types of data involved]\nActions taken: [Security measures implemented]\n\nWe take your security seriously and have:\n- Immediately secured the affected systems\n- Launched a full investigation\n- Notified relevant authorities\n\nRecommended actions:\n1. Change your password immediately\n2. Enable two-factor authentication\n3. Monitor your account for suspicious activity\n\nWe sincerely apologize for any inconvenience.\n\nSecurity Team"
+      },
+      {
+        "id": "cookie-consent",
+        "name": "Cookie Consent Inquiry",
+        "content": "Thank you for your inquiry about our cookie usage.\n\nWe use cookies to enhance your browsing experience and provide personalized content. Our cookie policy complies with GDPR and other privacy regulations.\n\nTypes of cookies we use:\n- Essential: Required for site functionality\n- Analytics: Help us improve our service\n- Marketing: Personalize your experience\n\nYou can manage your cookie preferences at any time through our Cookie Settings page. For more details, please review our Privacy Policy.\n\nBest regards,\n[Your Name]"
+      }
+    ],
+    "login": [
+      {
+        "id": "forgot-password",
+        "name": "Forgot Password",
+        "content": "I understand you're having trouble accessing your account. Let me help you reset your password.\n\nPlease follow these steps:\n1. Go to our login page\n2. Click 'Forgot Password'\n3. Enter your registered email address\n4. Check your inbox for a password reset link (check spam folder too)\n5. Follow the link to create a new password\n\nThe reset link expires in 24 hours for security reasons.\n\nIf you don't receive the email within 10 minutes, please let me know and I'll send another one.\n\nBest regards,\n[Your Name]\nSupport Team"
+      },
+      {
+        "id": "account-locked",
+        "name": "Account Locked",
+        "content": "I see that your account has been temporarily locked due to multiple failed login attempts. This is a security measure to protect your account.\n\nYour account will automatically unlock in [X] hours. Alternatively, I can unlock it for you right now after verifying your identity.\n\nTo verify, please provide:\n- Your registered email address\n- Last 4 digits of your phone number on file\n\nOnce verified, I'll unlock your account immediately.\n\nTo prevent this in the future, consider:\n- Using a password manager\n- Enabling two-factor authentication\n\nBest regards,\n[Your Name]"
+      },
+      {
+        "id": "2fa-setup",
+        "name": "Two-Factor Authentication Setup",
+        "content": "Great choice in enabling two-factor authentication! This will significantly enhance your account security.\n\nHere's how to set it up:\n\n1. Log into your account\n2. Go to Settings > Security\n3. Click 'Enable Two-Factor Authentication'\n4. Choose your preferred method:\n   - Authenticator app (recommended)\n   - SMS text message\n   - Email code\n\n5. Follow the on-screen instructions\n6. Save your backup codes in a safe place\n\nOnce enabled, you'll need both your password and a verification code to log in.\n\nNeed help with any step? I'm here to assist!\n\nBest regards,\n[Your Name]"
+      }
+    ],
+    "payments": [
+      {
+        "id": "payment-failed",
+        "name": "Payment Failed",
+        "content": "I'm sorry to hear your payment didn't go through. Let's resolve this quickly.\n\nCommon reasons for payment failures:\n- Insufficient funds\n- Expired card\n- Incorrect card details\n- Bank security restrictions\n\nWhat you can do:\n1. Verify your card details are correct\n2. Check with your bank if they blocked the transaction\n3. Try a different payment method\n4. Update your billing information\n\nI can also help you:\n- Retry the payment manually\n- Switch to a different payment method\n- Set up an alternative billing schedule\n\nPlease let me know how you'd like to proceed.\n\nBest regards,\n[Your Name]\nBilling Team"
+      },
+      {
+        "id": "refund-request",
+        "name": "Refund Request",
+        "content": "Thank you for contacting us about your refund request.\n\nI've reviewed your account and can confirm that your request for [product/service] on [date] qualifies for a refund under our policy.\n\nRefund details:\n- Amount: [amount]\n- Method: Original payment method\n- Processing time: 5-10 business days\n- Reference number: [REF-XXXXX]\n\nYou'll receive an email confirmation once the refund is processed. The funds should appear in your account within the specified timeframe.\n\nIs there anything else I can help you with?\n\nBest regards,\n[Your Name]"
+      },
+      {
+        "id": "invoice-request",
+        "name": "Invoice Request",
+        "content": "I'd be happy to provide you with an invoice for your recent purchase.\n\nI've generated an invoice for:\n- Order #[ORDER-NUMBER]\n- Date: [DATE]\n- Amount: [AMOUNT]\n\nYou can download your invoice in two ways:\n1. Check your email - I've just sent it to [email]\n2. Access it anytime from your account dashboard under 'Billing > Invoices'\n\nThe invoice includes:\n- Itemized charges\n- Payment method\n- Transaction ID\n- Company tax details\n\nNeed any modifications to the invoice? Let me know!\n\nBest regards,\n[Your Name]"
+      }
+    ],
+    "technical": [
+      {
+        "id": "app-crash",
+        "name": "App Crash/Not Loading",
+        "content": "I'm sorry you're experiencing issues with our app. Let's get this fixed for you.\n\nPlease try these troubleshooting steps:\n\n1. Clear your browser cache and cookies\n2. Update to the latest version of the app\n3. Try a different browser or device\n4. Disable browser extensions temporarily\n5. Check your internet connection\n\nIf the issue persists:\n- What device/browser are you using?\n- When did this start happening?\n- Any error messages you're seeing?\n\nThis information will help me escalate to our technical team if needed.\n\nBest regards,\n[Your Name]\nTechnical Support"
+      },
+      {
+        "id": "feature-not-working",
+        "name": "Feature Not Working",
+        "content": "Thank you for reporting this issue with [feature name]. I understand how frustrating this must be.\n\nI've checked our system and here's what I found:\n[Status of the feature/known issues]\n\nTo resolve this, please:\n1. [Specific troubleshooting step 1]\n2. [Specific troubleshooting step 2]\n3. [Specific troubleshooting step 3]\n\nIf these steps don't work, our technical team can investigate further. Would you be able to provide:\n- Screenshots or screen recording of the issue\n- Steps to reproduce the problem\n- Your account email for reference\n\nWe're committed to getting this working for you.\n\nBest regards,\n[Your Name]"
+      },
+      {
+        "id": "integration-help",
+        "name": "Integration Setup Help",
+        "content": "I'd be happy to help you set up the integration with [service name].\n\nHere's a step-by-step guide:\n\n1. Navigate to Settings > Integrations\n2. Find [service name] in the list\n3. Click 'Connect'\n4. Authorize the connection using your [service] credentials\n5. Configure your preferences:\n   - [Setting 1]\n   - [Setting 2]\n   - [Setting 3]\n6. Click 'Save' to activate\n\nCommon setup tips:\n- Ensure you have admin access to both platforms\n- Check that API permissions are enabled\n- Allow up to 15 minutes for initial sync\n\nNeed help with a specific step? I'm here to guide you through it!\n\nBest regards,\n[Your Name]"
+      }
+    ],
+    "account": [
+      {
+        "id": "update-email",
+        "name": "Update Email Address",
+        "content": "I can help you update your email address on file.\n\nFor security purposes, here's the process:\n\n1. Log into your account\n2. Go to Settings > Account Information\n3. Click 'Edit' next to your email address\n4. Enter your new email\n5. Verify your current password\n6. Confirm the change via email sent to BOTH addresses\n\nImportant notes:\n- You'll need access to your current email to verify\n- All future notifications will go to the new address\n- Your login credentials will remain the same\n\nIf you no longer have access to your current email, I'll need to verify your identity through alternative methods. Let me know if this is the case.\n\nBest regards,\n[Your Name]"
+      },
+      {
+        "id": "delete-account",
+        "name": "Account Deletion Request",
+        "content": "I'm sorry to see you go. Before we proceed with deleting your account, I want to make sure you're aware:\n\nDeleting your account will:\n- Permanently remove all your data\n- Cancel any active subscriptions\n- Revoke access to all features\n- Cannot be undone after 30 days\n\nAlternatives to consider:\n- Downgrade to a free plan\n- Temporarily deactivate your account\n- Export your data before deletion\n\nIf you'd still like to proceed:\n1. Reply confirming your decision\n2. We'll send a verification email\n3. Your account will be scheduled for deletion\n4. You have 30 days to cancel this request\n\nIs there anything we could do to improve your experience?\n\nBest regards,\n[Your Name]"
+      },
+      {
+        "id": "subscription-change",
+        "name": "Subscription Plan Change",
+        "content": "I'd be happy to help you change your subscription plan.\n\nCurrent plan: [PLAN NAME]\nRequested plan: [NEW PLAN]\n\nHere's what will happen:\n- Upgrade: Changes take effect immediately, prorated charge applies\n- Downgrade: Changes at next billing cycle, no immediate charge\n\nYour new plan includes:\n- [Feature 1]\n- [Feature 2]\n- [Feature 3]\n\nBilling details:\n- New monthly rate: [AMOUNT]\n- Next billing date: [DATE]\n- Prorated adjustment: [AMOUNT if applicable]\n\nTo proceed:\n1. Log into your account\n2. Go to Settings > Subscription\n3. Select your new plan\n4. Confirm the change\n\nOr I can process this change for you right now. Just let me know!\n\nBest regards,\n[Your Name]"
+      }
+    ],
+    "general": [
+      {
+        "id": "welcome-message",
+        "name": "Welcome New User",
+        "content": "Welcome to [Company Name]! We're thrilled to have you on board.\n\nTo help you get started, here are some helpful resources:\n\n📚 Getting Started Guide: [link]\n🎥 Video Tutorials: [link]\n💬 Community Forum: [link]\n📧 Support: We're here 24/7\n\nQuick tips for success:\n1. Complete your profile setup\n2. Explore our key features\n3. Join our onboarding webinar (next session: [date])\n4. Check out our blog for tips and best practices\n\nHave questions? Don't hesitate to reach out. We're here to help you succeed!\n\nBest regards,\n[Your Name]\nCustomer Success Team"
+      },
+      {
+        "id": "feature-request",
+        "name": "Feature Request Response",
+        "content": "Thank you for taking the time to share your feature suggestion!\n\nYour idea: [Brief description of requested feature]\n\nWe really appreciate user feedback as it helps us improve our product. I've forwarded your suggestion to our product team for review.\n\nHere's what happens next:\n1. Our team evaluates the request\n2. We assess feasibility and priority\n3. If approved, it's added to our roadmap\n4. You'll be notified of any updates\n\nIn the meantime, you might find these existing features helpful:\n- [Related feature 1]\n- [Related feature 2]\n\nWant to stay updated? Follow our changelog: [link]\n\nThank you for helping us build a better product!\n\nBest regards,\n[Your Name]"
+      },
+      {
+        "id": "general-inquiry",
+        "name": "General Inquiry Response",
+        "content": "Thank you for reaching out to us!\n\nI've reviewed your inquiry about [topic] and I'm happy to help.\n\n[Provide specific answer or information here]\n\nAdditional information that might be helpful:\n- [Point 1]\n- [Point 2]\n- [Point 3]\n\nUseful resources:\n📖 Documentation: [link]\n❓ FAQ: [link]\n🎓 Knowledge Base: [link]\n\nIs there anything else you'd like to know? I'm here to help!\n\nBest regards,\n[Your Name]\nSupport Team"
+      }
+    ]
+  }
+}
